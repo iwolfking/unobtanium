@@ -17,14 +17,6 @@ public class WoldMixinCanceller implements MixinCanceller {
             }
         }
 
-        if(LoadingModList.get().getModFileById("the_vault") != null) {
-            /*
-                The vanilla Vault Hunters World Chunk mixin has issues, we cancel it and re-implement our own.
-            */
-            if(s.equals("iskallia.vault.mixin.MixinWorldChunk")) {
-                return true;
-            }
-        }
         final String CIT_PREFIX = "shcm.shsupercm.fabric.citresewn.mixin.";
         if (   s.equals(CIT_PREFIX + "citarmor.ItemStackMixin")
             || s.equals(CIT_PREFIX + "citelytra.ElytraFeatureRendererMixin")

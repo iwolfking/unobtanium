@@ -14,7 +14,7 @@ plugins {
     id 'eclipse'
     id 'idea'
     id 'net.minecraftforge.gradle' version '[6.0.16,6.2)'
-    id 'com.radimous.vh-addon-dev' version '0.3.6'
+    id 'com.radimous.vh-addon-dev' version 'latest.release'
 }
 
 apply plugin: 'org.spongepowered.mixin'
@@ -156,7 +156,7 @@ dependencies {
 
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 
-    implementation fg.deobf("curse.maven:vault-hunters-official-mod-458203:9761357")
+    implementation fg.deobf("curse.maven:vault-hunters-official-mod-458203:10573607")
     implementation fg.deobf("curse.maven:vault-hunters-api-1118899:8571300")
 
     // vh deps
